@@ -1,0 +1,14 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE and GUI tools
+.vscode/
+.settings/
+.project
+.dbeaver/
+*.log
+
+# Data files (如果未來有放測試用的輕量 csv)
+*.csv
+*.sql.gz
